@@ -1,0 +1,1 @@
+[JavaDocs](www.javadoc.io/doc/ru.ydn.wicket.wicket-orientdb/wicket-orientdb/)
